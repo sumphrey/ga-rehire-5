@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DB_HOST: testbanner.dbpvt.ucmooci.oraclevcn.com # IP of the remote Oracle Server
+      DB_PORT: 1521
+      DB_SERVICE_NAME: pprd.dbpvt.ucmooci.oraclevcn.com # Oracle Service Name
+      DB_USER: CMSUSATURN
+      DB_PASS: oDe78Kobe!ub
+    volumes:
+      - ./src:/var/www/html
+
